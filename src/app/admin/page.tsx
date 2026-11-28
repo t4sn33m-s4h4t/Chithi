@@ -11,6 +11,11 @@ export default function AdminPage() {
   const [languages, setLanguages] = useState(() => store.listLanguages());
   const [search, setSearch] = useState('');
 
+  async function logout() {
+    await fetch('/api/admin/logout', { method: 'POST' });
+    window.location.href = '/admin/login';
+  }
+
   function refresh() {
     setOrders(store.listOrders());
     setLanguages(store.listLanguages());
@@ -38,6 +43,7 @@ export default function AdminPage() {
     <>
       <h1>Admin — Orders</h1>
       <p>This is the admin panel. Orders are stored in this browser in the standalone version (localStorage). To share orders across devices, add the Postgres database — see README.</p>
+      <p><button type="button" onClick={logout}>Sign out</button></p>
 
       <section>
         <h2>Orders ({orders.length})</h2>

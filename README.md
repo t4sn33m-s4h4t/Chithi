@@ -23,7 +23,27 @@ Or book a pickup: we collect a letter you wrote yourself and deliver it.
 | `/` | Homepage — hero, how it works, “Pick a design” gallery (7 designs) |
 | `/studio` | Letter Studio — 8 templates or blank, live preview, customisation, order form |
 | `/track` | Track an order by its `CTH-…` code, with a delivery timeline |
-| `/admin` | Admin panel — list orders, change delivery status, manage language greetings/sign-offs |
+| `/admin` | Admin panel — list orders, change delivery status, manage language greetings/sign-offs. **Password locked** — see “Admin password” below. |
+
+## Admin password
+
+`/admin` is protected by a password. The password is **not** stored in
+the code or in GitHub (the repo is public, so a password there would be
+visible to everyone). It lives only as an environment variable:
+
+1. In Vercel → Project **chithi** → Settings → Environment Variables, add:
+   ```
+   ADMIN_PASSWORD=<your chosen password>
+   ```
+   (Production scope is enough.)
+2. Redeploy the project (Deployments → ⋯ → Redeploy, or push any change).
+3. Open `/admin` → you are sent to `/admin/login`. Enter the password.
+   You stay signed in for 7 days on that browser, and can sign out from
+   the Admin page.
+
+Until `ADMIN_PASSWORD` is set, `/admin` stays locked for everyone —
+nobody can get in, including the owner. If you forget the password,
+change the value in Vercel and redeploy.
 
 ### Designs (7)
 
