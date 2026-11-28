@@ -4,6 +4,7 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Chithi — The Analog Social Network',
   description: 'Hand-delivered letters for all of Bangladesh. Design your own letter or pick a template, customise it, and we deliver it by hand.',
+  icons: { icon: '/favicon.svg' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
