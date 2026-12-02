@@ -16,6 +16,10 @@ Or book a pickup: we collect a letter you wrote yourself and deliver it.
 - Payment: **bKash, Nagad, Cash on Delivery** (confirmed manually — no live payment gateway yet)
 - Every order gets a tracking code like `CTH-ABC123`
 
+## Screenshot
+
+![Chithi homepage](screenshot.png)
+
 ## Pages
 
 | Page | What it does |
