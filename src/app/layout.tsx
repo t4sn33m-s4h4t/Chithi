@@ -5,6 +5,28 @@ export const metadata: Metadata = {
   title: 'Chithi — The Analog Social Network',
   description: 'Hand-delivered letters for all of Bangladesh. Design your own letter or pick a template, customise it, and we deliver it by hand.',
   icons: { icon: '/favicon.svg' },
+  metadataBase: new URL('https://chithi-xi.vercel.app'),
+  openGraph: {
+    title: 'Chithi — The Analog Social Network',
+    description: 'Hand-delivered letters for all of Bangladesh. Design your own letter or pick a template, customise it, and we deliver it by hand.',
+    url: 'https://chithi-xi.vercel.app',
+    siteName: 'Chithi',
+    type: 'website',
+    images: [
+      {
+        url: 'https://raw.githubusercontent.com/t4sn33m-s4h4t/Chithi/main/screenshot.png',
+        width: 1280,
+        height: 800,
+        alt: 'Chithi — hand-delivered letters for Bangladesh',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Chithi — The Analog Social Network',
+    description: 'Hand-delivered letters for all of Bangladesh. Design your own letter or pick a template, customise it, and we deliver it by hand.',
+    images: ['https://raw.githubusercontent.com/t4sn33m-s4h4t/Chithi/main/screenshot.png'],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
